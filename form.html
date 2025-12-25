@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <form>
+        <fieldset>
+            <legend><h1>ABOUT ME</h1></legend>
+        <label for= "username">username</label><br>
+        <input type = "text" values="username"><br>
+        <label for = "password">Password</label><br>
+        <input type = "password" name="Password"><br><hr>
+
+        <input type="date" id="birthday" name="birthday">Enter DOB<hr>
+
+        <label for="radio">Gender</label><br>
+        <!-- In edge it is working differently,Try there also -->
+         <label for="male">Male</label>
+        <input type = "radio" id="Male" name="gender"><br>
+        <label for="female">Female</label>
+        <input type = "radio" id="Female" name="gender"><br><hr>
+        <label for="radio">Gender</label><br>
+        <!-- if the ""name " are different like gender 1,gender2,gender3 then we cqan select multiple option at a time...otherwise we can select only one option-->
+         <label for="boy">Boy</label>
+        <input type = "radio" id="boy" name="gender"><br>
+        <label for="Girl">Girl</label>
+        <input type = "radio" id="Female" name="gender1"><hr>
+
+        <label for="checkbox">Hobbies</label><br>
+        <input type="checkbox" id="reading" name="hobbies">
+        <label for="checkbox">reading</label><br>
+       <input type="checkbox" id="writing" name="hobbies">
+        <label for="checkbox">writing</label><br>
+        <input type="checkbox" id="coding" name="hobbies">
+        <label for="checkbox">coding</label><br>
+        <input type="checkbox" id="cooking" name="hobbies">
+        <label for="checkbox">cooking</label><hr>
+
+        <label for="country">Choose your country</label>
+        <select id="country">
+            <option value="India" name="India">India</option>
+            <option value="Pakistan" name="Pakistan">Pakistan</option>
+            <option value="Bhangladesh" name="Bhangladesh">Bhangladesh</option>
+            <option value="china" name="china">china</option>
+            <option value="bhutan" name="bhutan">bhutan</option>
+        </select>
+          <br><br>
+
+         <label for="country">Choose you friend's country</label>
+        <select id="country">
+            <option value="India" name="India" id="India">India</option>
+            <option value="Pakistan" name="Pakistan" id="Pakistan">Pakistan</option>
+            <option value="Bhangladesh" name="Bhangladesh" id="Bangladesh">Bhangladesh</option>
+            <option value="china" name="china" id="China">china</option>
+            <option value="bhutan" name="bhutan" id="Bhutan">bhutan</option>
+        </select>
+        <hr>
+
+
+        <label for="About">About Yourself:</label><br>
+        <textarea id="About" name="About" rows="8" cols="40"
+        placeholder="Write about yourself...."></textarea>
+        <br>
+
+        
+
+<input type="submit" value="submit">
+<input type="reset" value="reset">
+<input type="File" id="Fileupload" name="my file" accept=".jpg,.png" multiple required>
+
+
+<!-- create a student form in which u have to add suitable fields like name password confirm password,email,radio buttons for selecting,year for your education, then you have to use suitable dropdown list which can check for six type of engineering aand then you have to add suitable 5 checkboxes tha has the options related to your selcted engineering course after that you have to add suitable description of your self and that would be fixed(write in placeholder) add 3 buttons in the -->
+       
+
+        
+
+        <br><hr>
+
+    </form>
+    
+</body>
+</html>

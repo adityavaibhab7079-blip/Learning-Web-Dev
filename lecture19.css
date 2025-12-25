@@ -1,0 +1,36 @@
+body
+{
+    background-color:rgb(157, 157, 234);
+}
+table
+{
+    background-color: aqua;
+    border:10px;
+    text-align: left;
+    font-size: larger;
+    padding: 10px;
+    margin:10px;
+    text-decoration: dotted;
+    text-transform: lowercase;
+    border-radius: 20px;
+}
+th
+{
+    color: rgb(177, 226, 43);
+    text-transform: uppercase;
+    background-color: rgb(152, 26, 47);
+    border-radius: 30px;
+    text-align: center;
+    margin:10px;
+}
+tr:hover
+{
+    background-color: yellowgreen;
+}
+td
+{
+    color: rgb(165, 34, 34);
+    text-align: center;
+    
+
+}

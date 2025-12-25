@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //Anonymous function
+        const sum = function(a,b)
+        {
+            return a + b;
+        }
+            console.log(sum(4,5))
+
+
+
+        //Arrow function
+        const square = n => n*n;
+        console.log(square(5))
+
+        const cube = n => n*n*n;
+        console.log(cube(7))
+
+        let a = 10   // a is global variable
+        function show()
+        {
+            let b = 18;  //b is local variable
+            console.log(b)
+        }
+        show()
+        console.log(a)
+    </script>
+</body>
+</html>

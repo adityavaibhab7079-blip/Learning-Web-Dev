@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p style="color: aqua;">KEYBOARD EVENTS</p>
+    <form>
+        <div id="one">
+            <p>KEYDOWN</p><br>
+            <input type="text" onkeydown="alert('keydown is working'+this.value)">
+            <p>KEYUP</p><br>
+            <input type="text" onkeyup="alert('keyup is working'+this.value)">
+            <p>KEYPRESS</p><br>
+            <input type="text" onkeypress="alert('keypress is working'+this.value)">
+            <!-- KEYDOWN ME BACKSPACE KARNE ME POP UP KHULEGA...LEKIN KEYPRESS ME BACKSPACE ME NAHI KHULEGA... -->
+        </div>
+    </form>
+</body>
+</html>

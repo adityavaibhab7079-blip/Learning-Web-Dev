@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <!-- create a student form in which u have to add suitable fields like name password confirm password,email,radio buttons for selecting,year for your education, then you have to use suitable dropdown list which can check for six type of engineering and then you have to add suitable 5 checkboxes tha has the options related to your selcted engineering course after that you have to add suitable description of your self and that would be fixed(write in placeholder) add 3 buttons in the form -->
+        
+
+    <form>
+        <fieldset>
+            <legend><h1>ABOUT ME</h1></legend>
+        <label for= "username">username</label><br>
+        <input type = "text" values="username"><br>
+        <label for = "password">Password</label><br>
+        <input type = "password" name="Password"><br>
+        <label for = "Confirm password">Confirm password</label><br>
+        <input type = "Confirm password" name=""><br>
+        <label for= "Email">Email</label><br>
+        <input type = "text" values="Email"><br>
+        <hr>
+
+
+        <label for="radio">select your year</label><br>
+        <!-- In edge it is working differently,Try there also -->
+         <label for="1st year">1st year</label>
+        <input type = "radio" id="Male" name="select your year"><br>
+        <label for="2nd year">2nd year</label>
+        <input type = "radio" id="2nd year" name="select your year"><br>
+        <label for="3rd year">3rd year</label>
+        <input type = "radio" id="3rd year" name="select your year"><br>
+        <label for="4th year">4th year</label>
+        <input type = "radio" id="4th year" name="select your year"><br><hr>
+
+        <label for="country">Choose your course</label>
+        <select id="country">
+            <option value="Computer science and engineering" name="Computer science and engineering">Computer science and engineering</option>
+            <option value="ECE" name="ECE">ECE</option>
+            <option value="Mechanical engineering" name="Mechanical engineering">Mechanical engineering</option>
+            <option value="Civil Engineering" name="Civil Engineering">Civil Engineering</option>
+            <option value="Biotechnology Engineering" name="Biotechnology Engineering">Biotechnology Engineering</option>
+            <option value="Mettullargy Engineering" name="Mettullargy Engineering">Mettullargy Engineering</option>
+            <option value="Production and mining Engineering" name="Production and mining Engineering">Production and mining Engineering</option>
+            <option value="EIE" name="EIE">EIE</option>
+
+            
+            
+        </select><br><hr>
+        <label for="checkbox">Subjects</label><br>
+        <input type="checkbox" id="Internet programming laboratory" name="hobbies">
+        <label for="checkbox">Internet programming laboratory</label><br>
+        <input type="checkbox" id="Python" name="Subjects">
+        <label for="checkbox">Python</label><br>
+        <input type="checkbox" id="Maths" name="Subjects">
+        <label for="checkbox">Maths</label><br>
+        <input type="checkbox" id="ECE theoretical" name="Subjects">
+        <label for="checkbox">ECE theoretical</label><br>
+        <input type="checkbox" id="ECE practical" name="Subjects">
+        <label for="checkbox">ECE practical</label><br>
+        <input type="checkbox" id="CSE 111" name="Subjects">
+        <label for="checkbox">CSE 111</label><hr>
+
+        <label for="About">About Yourself:</label><br>
+        <textarea id="About" name="About" rows="8" cols="40"
+        placeholder="Write about yourself...."></textarea>
+        <br>
+
+<input type="submit" value="submit">
+<input type="reset" value="reset">
+        
+
+        </fieldset>
+
+        
+        </form>
+</body>
+</html>

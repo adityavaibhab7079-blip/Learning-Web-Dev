@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <img src="Screenshot 2025-09-14 214021.png" height="300" width="250" id="photo">
+    <script>
+        // getattribute usage
+        let a=document.getElementById("photo").getAttribute("src")
+        console.log("Before",a);
+        // setattribute usage
+        let b=document.getElementById("photo").setAttribute("src","Screenshot 2025-09-14 214021.png")
+        console.log("After setting",b);
+        let c=document.getElementById("photo").getAttribute("src")
+        console.log("After",c);
+    </script>
+</body>
+</html>

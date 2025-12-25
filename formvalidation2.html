@@ -1,0 +1,163 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> /*step 2 */
+        .error{
+            color:brown;
+            font-size: 15px;
+        }
+    </style>
+</head>
+<body>
+    
+     <form onsubmit="return validateform()">  Step 1 -->
+        <!-- Name:<br>
+        <input type="text" id="name"><br>
+        <span id="nameError" class="error"></span><br>
+        Email:<br>
+        <input type="email" id="email"><br>
+        <span id="emailError" class="error"></span><br>
+        password:<br>
+        <input type="password" id="password"><br>
+        <span id="passError" class="error"></span><br>
+        <button type="submit">Submit</button>
+    </form>
+    <script> -->
+<!-- // step 3
+        function validateform()
+        {
+        let name=document.getElementById("name").value.trim();    //trim is used to remove the trailing space(name likhne se pehle space de de usi ko trima karta h....)
+        let email=document.getElementById("email").value.trim();
+        let pass=document.getElementById("password").value.trim();
+        let valid=true;
+//Step 4
+        document.getElementById("nameError").innerHTML="";    //for emptying  or clearing the already filled data........
+        document.getElementById("emailError").innerHTML="";
+        document.getElementById("passError").innerHTML="";
+        }
+//step 5(Main Validation )....
+if (name==="")
+{
+    document.getElementById("nameError").innerHTML="Name should not be Empty";
+    valid=false;
+}
+if (email==="")
+{
+    document.getElementById("emailError").innerHTML="Email should not be Empty";
+    valid=false;
+}
+else if(!email.include("@")|| !email.includes("."))
+{
+    document.getElementById("emailError").innerHTML="INVALID EMAIL ADDRESS.";
+    valid=false;
+}
+if(pass==="")
+{
+    document.getElementById("passError").innerHTML="Enter password please.";
+    valid=false;
+}
+else if(pass.length<6) -->
+<!-- {
+    document.getElementById("passError").innerHTML="It should be greater than six character."
+    valid=false;
+}
+return valid;
+
+    </script> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Create a form for your organisation in which you are working as a software developer the fields of the form is name,email,password,current password,mobile,age,adderss, gender,roll(dropdown),hobbies(checkboxes),bio(textarea)...Every field must include suitable set of validation without required keyword,password and confirm password should match,address must have 200 to 300 character ,for age you need to choose an age between 18 to 55..this form must be placed in the centre and there should be hoverwhen you type your name while typing the text must be changed to purple color...The background color of the webpage will change to teal color after you submit the form...and a new popup will comeup there which says ("Welcome to google") -->
+<!-- </body>
+</html> --> 
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> /*step 2 */
+        .error{
+            color:brown;
+            font-size: 15px;
+        }
+    </style>
+</head>
+<body>
+    
+     <form onsubmit=""><!--  Step 1 -->
+        Name:<br>
+        <input type="text" id="name"><br>
+        <span id="nameError" class="error"></span><br>
+        Email:<br>
+        <input type="email" id="email"><br>
+        <span id="emailError" class="error"></span><br>
+        password:<br>
+        <input type="password" id="password"><br>
+        <span id="passError" class="error"></span><br>
+        <button type="submit">Submit</button>
+    </form>
+    <script>
+// step 3
+        function validateform()
+        {
+        let name=document.getElementById("name").value.trim();    //trim is used to remove the trailing space(name likhne se pehle space de de usi ko trima karta h....)
+        let email=document.getElementById("email").value.trim();
+        let pass=document.getElementById("password").value.trim();
+        let valid=true;
+//Step 4
+        document.getElementById("nameError").innerHTML="";    //for emptying  or clearing the already filled data........
+        document.getElementById("emailError").innerHTML="";
+        document.getElementById("passError").innerHTML="";
+        }
+//step 5(Main Validation )....
+if (name==="")
+{
+    document.getElementById("nameError").innerHTML="Name should not be Empty";
+    valid=false;
+}
+if (email==="")
+{
+    document.getElementById("emailError").innerHTML="Email should not be Empty";
+    valid=false;
+}
+else if(!email.include("@")|| !email.includes("."))
+{
+    document.getElementById("emailError").innerHTML="INVALID EMAIL ADDRESS.";
+    valid=false;
+}
+if(pass==="")
+{
+    document.getElementById("passError").innerHTML="Enter password please.";
+    valid=false;
+}
+else if(pass.length<6)
+{
+    document.getElementById("passError").innerHTML="It should be greater than six character."
+    valid=false;
+}
+return valid;
+
+    </script>
+</body>
+</html>

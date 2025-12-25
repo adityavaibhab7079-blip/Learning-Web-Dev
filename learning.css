@@ -1,0 +1,65 @@
+p{
+    background-color: teal;
+}
+h1{
+    font-style: italic;
+}
+h2{
+    background-color: aqua;
+    border: 10px 10px solid red;
+}
+#one{
+    font-style: oblique;
+    color: crimson;
+    background-color: aquamarine;
+    
+}
+#two{
+    font-style: normal;
+    color: blue;
+    background-color: rgb(16, 103, 103);
+}
+.Sup{
+    background-color: rgb(192, 175, 66);
+    color: blueviolet;
+}
+a[href="https://www.google.com"]
+{
+    background-color: rgb(228, 137, 137);
+    
+}
+a[href="https://www.lpu.com"]
+{
+    background-color: aquamarine;
+    text-align: right;
+} */
+
+/* *{
+    background-color: rgb(55, 124, 184);
+    color: brown;
+    font-style: italic;
+    text-align: center;
+    text-decoration: dotted;
+    padding: auto;
+}
+
+
+.sup:hover{
+    background-color: aqua;
+}
+
+#one:hover{
+    color: blue;
+    font-size: larger;
+}
+#two:hover{
+    color: brown;
+    font-size: large;
+    background-color: aquamarine;
+}
+#three,p,.bm,h1{
+    color: rgb(200, 139, 53);
+
+}
+
+}
